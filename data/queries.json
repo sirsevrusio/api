@@ -1,0 +1,48 @@
+{
+    "johndoe@xyz.com": [
+        {
+            "timestamp": "2025-08-15 20:04:58 IST",
+            "name": "John Doe",
+            "subject": "Querying about Nothing",
+            "description": "There's nothing to be queried about."
+        },
+        {
+            "timestamp": "2025-08-15 20:05:13 IST",
+            "name": "John Doe",
+            "subject": "Querying about Nothing",
+            "description": "There's nothing to be queried about."
+        },
+        {
+            "timestamp": "2025-08-15 20:06:15 IST",
+            "name": "John Doe",
+            "subject": "Querying about Nothing",
+            "description": "There's nothing to be queried about."
+        }
+    ],
+    "john@test.xyz": [
+        {
+            "timestamp": "2025-08-15 20:19:24 IST",
+            "name": "John Doe",
+            "subject": "Nothing",
+            "description": "Nothing to be queried about."
+        },
+        {
+            "timestamp": "2025-08-15 20:22:18 IST",
+            "name": "John Doe",
+            "subject": "Nothing",
+            "description": "Nothing to be queried about."
+        },
+        {
+            "timestamp": "2025-08-15 20:22:19 IST",
+            "name": "John Doe",
+            "subject": "Nothing",
+            "description": "Nothing to be queried about."
+        },
+        {
+            "timestamp": "2025-08-15 20:23:59 IST",
+            "name": "John Doe",
+            "subject": "Nothing",
+            "description": "Nothing to be queried about."
+        }
+    ]
+}
